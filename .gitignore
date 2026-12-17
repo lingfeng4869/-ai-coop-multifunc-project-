@@ -1,0 +1,12 @@
+.vs/
+x64/
+Debug/
+Release/
+upload/
+*.user
+*.exe
+*.obj
+*.pdb
+*.bin
+admin_password.txt
+
